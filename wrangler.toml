@@ -1,1 +1,6 @@
+name = "noirx-store"
+compatibility_date = "2026-12-08"
 
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
